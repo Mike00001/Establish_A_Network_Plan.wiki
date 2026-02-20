@@ -1,13 +1,19 @@
 ### 🛠️ Team Workspace (Internal)
-* [Step-by-Step Guide](Step-by-Step-Guide)
-* [Organization & Trello](Organization-and-Trello)
-* [Packet Tracer Drafts](Packet-Tracer-Drafts)
+
+* [Project Onboarding & CCNA Guide](Project-Onboarding-and-CCNA-Guide)
+* **Step-by-Step Implementation:**
+  * [Phase 1: Design & Architecture](Step-by-Step-Phase-1-Design)
+  * [Phase 2: Infrastructure & Routing](Step-by-Step-Phase-2-Infrastructure)
+  * [Phase 3: Services & Security](Step-by-Step-Phase-3-Security)
+  * [Phase 4: Documentation & Closure](Step-by-Step-Phase-4-Closure)
 
 ---
 
 ### 📚 Project Documentation (Deliverable)
-* [1. Network Topology](Network-Topology)
-* [2. IP Addressing & VLANs](IP-Addressing-and-VLANs)
-* [3. Access Control Matrix (ACL)](Access-Control-Matrix)
-* [4. Server Configurations](Server-Configurations)
-* [5. Operational Budget](Operational-Budget)
+
+* [1. Network Architecture & Topology](1.-Network-Architecture-and-Topology)
+* [2. IP Addressing & VLSM (v2.0)](2.-IP-Addressing-and-VLSM)
+* [3. Security & Access Control Matrix](3.-Security-and-Access-Control-Matrix)
+* [4. DMZ Services & Redundancy](4.-DMZ-Services-and-Redundancy)
+* [5. Operational Budget](5.-Operational-Budget)
+* [6. Final Report & Presentation Prep](6.-Final-Report-and-Presentation)
