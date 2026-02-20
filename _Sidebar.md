@@ -9,7 +9,7 @@
 
 ---
 
-### 📚 Project Documentation (Deliverable) :soon: COMING SOON
+### 📚 Project Documentation (Deliverable) :soon: **COMING SOON**
 
 * [1. Network Architecture & Topology](1.-Network-Architecture-and-Topology)
 * [2. IP Addressing & VLSM (v2.0)](2.-IP-Addressing-and-VLSM)
