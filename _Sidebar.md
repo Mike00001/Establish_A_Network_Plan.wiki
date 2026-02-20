@@ -1,4 +1,4 @@
-### 🛠️ Team Workspace (Internal) :soon: SOON
+### 🛠️ Team Workspace (Internal) 
 
 * [Project Onboarding & CCNA Guide](Project-Onboarding-and-CCNA-Guide)
 * **Step-by-Step Implementation:**
@@ -9,7 +9,7 @@
 
 ---
 
-### 📚 Project Documentation (Deliverable)
+### 📚 Project Documentation (Deliverable) :soon: COMING SOON
 
 * [1. Network Architecture & Topology](1.-Network-Architecture-and-Topology)
 * [2. IP Addressing & VLSM (v2.0)](2.-IP-Addressing-and-VLSM)
