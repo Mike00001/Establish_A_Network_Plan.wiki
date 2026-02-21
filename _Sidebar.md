@@ -4,6 +4,7 @@
 * [Project Requirements & Scope](Project-Requirements-and-Scope)
 * [Hardware Baseline & LLD](Hardware-Baseline-and-LLD)
 * [How to Work with CLI Scripts (Team Guide)](CLI-Script-How-To)
+* [Task Delivery Process (How to Submit)](Task-Delivery-Process)
 * **Step-by-Step Implementation:**
   * [Phase 1: Design & Architecture](Step-by-Step-Phase-1-Design)
   * [Phase 2: Infrastructure & Routing](Step-by-Step-Phase-2-Infrastructure)
