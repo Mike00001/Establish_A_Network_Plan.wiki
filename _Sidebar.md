@@ -2,6 +2,7 @@
 
 * [Project Onboarding & CCNA Guide](Project-Onboarding-and-CCNA-Guide)
 * [Project Requirements & Scope](Project-Requirements-and-Scope)
+* [Hardware Baseline & LLD](Hardware-Baseline-and-LLD)
 * **Step-by-Step Implementation:**
   * [Phase 1: Design & Architecture](Step-by-Step-Phase-1-Design)
   * [Phase 2: Infrastructure & Routing](Step-by-Step-Phase-2-Infrastructure)
