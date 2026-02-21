@@ -26,5 +26,5 @@ Building the network in Cisco Packet Tracer.
 
 ---
 ## ✅ Phase 1 Definition of Done (DoD)
-- [ ] VLSM Table completed and verified.
-- [ ] Topology drawn in Packet Tracer with all devices labeled.
+- [x] VLSM Table completed and verified.
+- [x] Topology drawn in Packet Tracer with all devices labeled.
