@@ -39,5 +39,6 @@ Currently, the company's PCs have no IP addresses. They are completely blind. Yo
 **📚 Resources to use:**
 * Our **VLSM Table** on the Wiki (essential for knowing the IPs, masks, and Gateways of each department).
 * Your **NetAcad CCNA 1** (Module 11 for IPv4 addressing) and **CCNA 2** (Module 7 for DHCP).
+* **Good to know:** Even though you'll mostly use the GUI, take a look at our [CLI Script How To Guide](CLI-Script-How-To) to understand how the rest of the team deploys configurations.
 
 ***
