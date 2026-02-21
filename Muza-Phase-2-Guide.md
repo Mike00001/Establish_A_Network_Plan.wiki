@@ -37,6 +37,7 @@ Currently, these switches are on factory defaults. They don't understand what th
 **📚 Resources to use:**
 * The **"Hardware Baseline & LLD"** document on our Wiki (to know which ports to use).
 * Your **NetAcad CCNA 2** courses (Module 3 for VLANs/Trunks, Module 6 for EtherChannel, Module 11 for Port Security).
+* **MUST READ:** Check out our internal [CLI Script How To Guide](CLI-Script-How-To) to learn the fastest and safest way to deploy your switch configurations.
 
 ---
 
