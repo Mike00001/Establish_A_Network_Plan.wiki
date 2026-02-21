@@ -10,6 +10,9 @@
   * [Phase 4: Documentation & Closure](Step-by-Step-Phase-4-Closure)
 * **Team Briefings:**
   * [Phase 2: CLI Guide](Phase-2-Guide)
+    * [André](André-Phase-2-Guide)
+    * [Muza](Muza-Phase-2-Guide)
+
 
 ---
 
