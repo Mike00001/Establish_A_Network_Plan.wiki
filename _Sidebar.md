@@ -8,6 +8,8 @@
   * [Phase 2: Infrastructure & Routing](Step-by-Step-Phase-2-Infrastructure)
   * [Phase 3: Services & Security](Step-by-Step-Phase-3-Security)
   * [Phase 4: Documentation & Closure](Step-by-Step-Phase-4-Closure)
+* **Team Briefings:**
+  * [CLI Guide](Phase-2)
 
 ---
 
