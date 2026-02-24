@@ -1,4 +1,4 @@
-# 🛡️ Phase 2.5: Device Hardening (Equipment Security)
+# Device Hardening (Equipment Security)
 
 ## 🎯 1. Mission Objective
 The client's requirements state: *"Implement measures like strong passwords and passwords policy, hardened devices and encryption"*. 
