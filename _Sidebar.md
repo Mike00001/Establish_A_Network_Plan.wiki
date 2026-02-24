@@ -14,6 +14,8 @@
   * **Phase 2:**
     * [André](André-Phase-2-Guide)
     * [Muza](Muza-Phase-2-Guide)
+  * **Phase 3:**
+    * [Team](Device-Hardening-(Equipment-Security))
 
 
 ---
