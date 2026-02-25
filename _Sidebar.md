@@ -20,10 +20,10 @@
 
 ---
 
-### 📚 Project Documentation (Deliverable) :soon: **COMING SOON**
+### 📚 Project Documentation (Deliverable)
 
 * [1. Network Architecture & Topology](1.-Network-Architecture-and-Topology)
-* [2. IP Addressing & VLSM (v2.0)](2.-IP-Addressing-and-VLSM)
+* [2. IP Addressing & VLSM](2.-IP-Addressing-and-VLSM)
 * [3. Security & Access Control Matrix](3.-Security-and-Access-Control-Matrix)
 * [4. DMZ Services & Redundancy](4.-DMZ-Services-and-Redundancy)
 * [5. Operational Budget](5.-Operational-Budget)
