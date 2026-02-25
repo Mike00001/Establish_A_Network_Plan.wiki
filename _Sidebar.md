@@ -27,4 +27,3 @@
 * [3. Security & Access Control Matrix](3.-Security-and-Access-Control-Matrix)
 * [4. DMZ Services & Redundancy](4.-DMZ-Services-and-Redundancy)
 * [5. Operational Budget](5.-Operational-Budget)
-* [6. Final Report & Presentation Prep](6.-Final-Report-and-Presentation)
